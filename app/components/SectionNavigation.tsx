@@ -7,6 +7,7 @@ const sections = [
   { id: "top", label: "首页" },
   { id: "commerce", label: "视频作品" },
   { id: "work", label: "制作方法" },
+  { id: "ability", label: "专业能力" },
   { id: "about", label: "关于我" },
   { id: "contact", label: "面试联系" },
 ];
@@ -18,28 +19,25 @@ export default function SectionNavigation() {
   const toggle = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
+    if (!expanded) return;
     const targets = sections.flatMap(({ id }) => {
       const element = document.getElementById(id);
       return element ? [element] : [];
     });
     const updateActive = () => {
-      const reached = targets.filter(
-        (element) => element.getBoundingClientRect().top <= window.innerHeight * 0.26,
-      );
-      setActive(reached.at(-1)?.id ?? "top");
+      const marker = Math.max(112, window.innerHeight * 0.26);
+      const lastSection = targets.findLast(element => element.getBoundingClientRect().top <= marker);
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      setActive(atEnd ? "contact" : lastSection?.id ?? "top");
     };
-    const observer = new IntersectionObserver(updateActive, {
-      rootMargin: "-25% 0px -74% 0px",
-      threshold: 0,
-    });
-    targets.forEach((element) => observer.observe(element));
     updateActive();
+    window.addEventListener("scroll", updateActive, { passive: true });
     window.addEventListener("resize", updateActive);
     return () => {
-      observer.disconnect();
+      window.removeEventListener("scroll", updateActive);
       window.removeEventListener("resize", updateActive);
     };
-  }, []);
+  }, [expanded]);
 
   useEffect(() => {
     if (!expanded) return;
@@ -77,8 +75,9 @@ export default function SectionNavigation() {
         ref={toggle}
         onClick={() => setExpanded((value) => !value)}
       >
-        <span aria-hidden="true">{expanded ? "×" : "≡"}</span>
-        {expanded ? "收起" : "导航"}
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <path d={expanded ? "M5 5l14 14M19 5L5 19" : "M3 6h18M3 12h18M3 18h18"} />
+        </svg>
       </button>
       <ol className="section-navigation__links" id="section-navigation-links">
         {sections.map(({ id, label }, index) => (

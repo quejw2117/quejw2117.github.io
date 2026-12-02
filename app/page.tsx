@@ -89,13 +89,7 @@ export default function Home() {
 
     gsap.registerPlugin(ScrollTrigger);
 
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
-
-    if (reducedMotion) {
-      return;
-    }
+    const motion = gsap.matchMedia(root);
 
     const handleSpecularMove = (event: globalThis.PointerEvent) => {
       const target = (event.target as Element | null)?.closest<HTMLElement>(
@@ -122,9 +116,8 @@ export default function Home() {
       target.style.setProperty("--surface-angle", `${angle}deg`);
     };
 
-    root.addEventListener("pointermove", handleSpecularMove);
-
-    const context = gsap.context(() => {
+    motion.add("(min-width: 861px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)", () => {
+      root.addEventListener("pointermove", handleSpecularMove);
       gsap.set(".site-header, .promo-bar", { y: -34, autoAlpha: 0 });
       gsap.set(".hero-title-line > span", {
         yPercent: 105,
@@ -435,17 +428,15 @@ export default function Home() {
           },
         },
       );
-    }, root);
+      return () => root.removeEventListener("pointermove", handleSpecularMove);
+    });
 
-    return () => {
-      root.removeEventListener("pointermove", handleSpecularMove);
-      context.revert();
-    };
+    return () => motion.revert();
   }, []);
 
   return (
     <main ref={rootRef} className="portfolio-home">
-      <SectionNavigation />
+      <a className="skip-to-films" href="#commerce">跳到视频作品</a>
       <div className="promo-bar">
         <span>PORTFOLIO 2026 · AI VIDEO DESIGN × VISUAL SYSTEMS</span>
         <span>SHENZHEN, CHINA</span>
@@ -467,6 +458,7 @@ export default function Home() {
           <SpecularLink className="contact-pill" href="#contact" radius={2}>
             联系我 <span aria-hidden="true">↗</span>
           </SpecularLink>
+          <SectionNavigation />
         </div>
       </header>
 
