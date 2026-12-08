@@ -13,6 +13,20 @@
       ],
       "videos": [
         {
+          "id": "glowing-wings",
+          "title": "小狗的发光翅膀",
+          "subtitle": "灯光一开一关，两只狗的反应也跟着变了。",
+          "src": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.mp4",
+          "poster": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.jpg",
+          "task": "",
+          "role": "",
+          "direction": "",
+          "method": "",
+          "correction": "",
+          "delivery": "9:16 竖屏，约 15 秒。",
+          "data": ""
+        },
+        {
           "id": "tiktok-20261016-01-christmas-basket",
           "title": "圣诞灯饰吊篮",
           "subtitle": "庭院布置与暖光氛围",
