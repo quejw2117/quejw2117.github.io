@@ -27,6 +27,21 @@
           "data": ""
         },
         {
+          "id": "pet-light-ball",
+          "title": "宠物发光变形球",
+          "subtitle": "一踩变飞盘，弹回球形后，猫和狗一起追着彩灯跑。",
+          "src": "/commerce-videos/uploads/tiktok-remakes/2026-12-19/pet-light-ball.mp4",
+          "mobileSrc": "/commerce-videos/mobile/pet-light-ball.mp4",
+          "poster": "/commerce-videos/uploads/tiktok-remakes/2026-12-19/pet-light-ball.jpg",
+          "task": "",
+          "role": "",
+          "direction": "",
+          "method": "",
+          "correction": "",
+          "delivery": "9:16 竖屏，约 16 秒。",
+          "data": ""
+        },
+        {
           "id": "tiktok-20261016-01-christmas-basket",
           "title": "圣诞灯饰吊篮",
           "subtitle": "庭院布置与暖光氛围",
@@ -210,6 +225,21 @@
         "/commerce-videos/uploads/beauty-fashion/2026-11-03/beauty-03.jpg"
       ],
       "videos": [
+        {
+          "id": "root-volume-spray",
+          "title": "发根蓬松喷雾",
+          "subtitle": "从货架选购到镜前试用，近看发根喷涂和抓揉造型的过程。",
+          "src": "/commerce-videos/uploads/beauty-fashion/2026-12-19/root-volume-spray.mp4",
+          "mobileSrc": "/commerce-videos/mobile/root-volume-spray.mp4",
+          "poster": "/commerce-videos/uploads/beauty-fashion/2026-12-19/root-volume-spray.jpg",
+          "task": "",
+          "role": "",
+          "direction": "",
+          "method": "",
+          "correction": "",
+          "delivery": "9:16 竖屏，约 34 秒。",
+          "data": ""
+        },
         {
           "id": "beauty-fashion-20261103-beauty-01",
           "title": "奶油色套装",
