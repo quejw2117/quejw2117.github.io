@@ -13,20 +13,6 @@
       ],
       "videos": [
         {
-          "id": "glowing-wings",
-          "title": "小狗的发光翅膀",
-          "subtitle": "灯光一开一关，两只狗的反应也跟着变了。",
-          "src": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.mp4",
-          "poster": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.jpg",
-          "task": "",
-          "role": "",
-          "direction": "",
-          "method": "",
-          "correction": "",
-          "delivery": "9:16 竖屏，约 15 秒。",
-          "data": ""
-        },
-        {
           "id": "pet-light-ball",
           "title": "宠物发光变形球",
           "subtitle": "一踩变飞盘，弹回球形后，猫和狗一起追着彩灯跑。",
@@ -39,6 +25,20 @@
           "method": "",
           "correction": "",
           "delivery": "9:16 竖屏，约 16 秒。",
+          "data": ""
+        },
+        {
+          "id": "glowing-wings",
+          "title": "小狗的发光翅膀",
+          "subtitle": "灯光一开一关，两只狗的反应也跟着变了。",
+          "src": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.mp4",
+          "poster": "/commerce-videos/uploads/tiktok-remakes/2026-12-08/glowing-wings.jpg",
+          "task": "",
+          "role": "",
+          "direction": "",
+          "method": "",
+          "correction": "",
+          "delivery": "9:16 竖屏，约 15 秒。",
           "data": ""
         },
         {
