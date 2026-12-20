@@ -1,0 +1,215 @@
+.hr-portfolio .agent-studio.section-space {
+  padding-block: 52px;
+  border-block: 1px solid var(--line);
+}
+
+.hr-portfolio .agent-studio .section-heading h2 {
+  font-size: 56px;
+  letter-spacing: 0;
+}
+
+.aw {
+  --pad: 32px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--paper);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color-scheme: dark;
+}
+
+.aw button, .aw select {
+  cursor: pointer;
+}
+
+.aw button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  color: var(--muted);
+  transition: color .16s, background .16s;
+}
+
+.aw button:hover { color: var(--paper); }
+.aw :is(select, input):focus-visible { outline: 2px solid var(--accent); }
+
+.aw-toolbar, .aw-tabs, .aw-tabs > div, .aw-summary, .aw-shots h4 {
+  display: flex;
+  align-items: center;
+}
+
+.aw-toolbar {
+  min-height: 68px;
+  border-bottom: 1px solid var(--line);
+  padding: 0 calc(var(--pad) - 10px) 0 var(--pad);
+  gap: 12px;
+}
+
+.aw-toolbar > svg { color: var(--accent); }
+.aw-toolbar h3 { font-size: 19px; font-weight: 560; }
+.aw-toolbar > span { margin-left: auto; color: var(--muted); font-size: 13px; }
+.aw-toolbar button, .aw-actions button { width: 44px; border-radius: 4px; }
+.aw-toolbar button:hover, .aw-actions button:hover { background: var(--surface-2); color: var(--accent); }
+
+.aw-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 32%) minmax(0, 1fr);
+}
+
+.aw-settings {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  padding: var(--pad);
+  border-right: 1px solid var(--line);
+  background: #111316;
+  border-bottom-left-radius: 8px;
+}
+
+.aw-settings label, .aw-settings legend {
+  display: block;
+  width: 100%;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.aw-options, .aw select, .aw input {
+  width: 100%;
+  margin-top: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.aw select, .aw input { padding: 0 12px; height: 48px; }
+.aw-options { display: flex; padding: 3px; }
+.aw-options button { flex: 1; border-radius: 3px; min-height: 38px; }
+.aw-options button[aria-pressed="true"] {
+  color: var(--paper);
+  background: #282c31;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.1);
+}
+
+.aw .aw-run {
+  min-height: 50px;
+  margin-top: 8px;
+  gap: 10px;
+  background: var(--accent);
+  color: var(--ink);
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.aw .aw-run:hover { background: #dbff88; color: var(--ink); }
+
+.aw-output {
+  min-width: 0;
+  padding: 12px var(--pad) 20px;
+  scroll-margin-top: 84px;
+  overflow-wrap: anywhere;
+}
+
+.aw-tabs {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.aw-tabs [role="group"] { gap: 28px; }
+.aw-tabs [role="group"] button { min-height: 54px; border-bottom: 2px solid transparent; }
+.aw-tabs button[aria-pressed="true"] { color: var(--paper); border-color: var(--accent); }
+.aw-summary {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 17px 0 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.aw-summary [role="status"] { color: var(--accent); }
+.aw-summary [role="status"]:empty { display: none; }
+.aw-shots { list-style: none; }
+.aw-shots li {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 13px 0;
+}
+
+.aw-shots li + li { border-top: 1px solid var(--line); }
+.aw-frame {
+  flex: none;
+  width: 45px;
+  aspect-ratio: 9/16;
+  background-size: 500% 100%;
+  border-radius: 4px;
+}
+
+.aw-number, .aw-shots h4 span {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 14px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.aw-number { color: var(--muted); padding: 18px 0; }
+.aw-shots h4 { gap: 12px; font-size: 16px; font-weight: 560; margin-bottom: 6px; }
+.aw-shots h4 span { color: var(--accent); }
+.aw-shots p, .aw-instructions {
+  line-height: 1.75;
+  color: #c3c7cc;
+  white-space: pre-line;
+}
+
+.aw-instructions { padding-block: 22px; max-width: 46em; }
+
+@media (max-width: 1100px) {
+  .aw { --pad: 22px; }
+  .aw-tabs [role="group"] { gap: 16px; }
+  .hr-portfolio .agent-studio .section-heading h2 { font-size: 42px; }
+}
+
+@media (max-width: 860px) {
+  .aw-grid { grid-template-columns: minmax(0, 1fr); }
+  .aw-settings {
+    gap: 16px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+  }
+  .aw-options button { min-height: 42px; }
+  .aw select, .aw input { font-size: 16px; }
+  .hr-portfolio .agent-studio .section-heading h2 { font-size: 34px; }
+  .aw-output { padding-top: 4px; }
+  .aw-shots li { align-items: flex-start; gap: 14px; padding-block: 17px; }
+  .aw-number { padding: 3px 0; }
+}
+
+@media (max-width: 540px) {
+  .aw { --pad: 16px; }
+  .aw-toolbar { min-height: 58px; gap: 8px; }
+  .aw-toolbar h3 { font-size: 17px; }
+  .aw-toolbar > span { font-size: 12px; }
+  .aw-tabs { position: relative; }
+  .aw-tabs [role="group"] { width: 100%; gap: 0; justify-content: space-between; }
+  .aw-tabs [role="group"] button { font-size: 14px; }
+  .aw-output { position: relative; }
+  .aw-actions { position: absolute; right: 0; top: calc(100% + 8px); }
+  .aw-summary { display: block; min-height: 62px; padding: 12px 90px 4px 0; line-height: 1.7; }
+  .aw-summary [role="status"] { display: block; }
+  .aw-shots h4 { gap: 8px; flex-wrap: wrap; font-size: 15px; }
+  .aw-shots li { gap: 12px; }
+  .aw-shots p { font-size: 14px; }
+}
+
+@media (max-width: 360px) {
+  .aw { --pad: 12px; }
+  .aw-toolbar > svg { display: none; }
+  .aw-options button { font-size: 14px; }
+}

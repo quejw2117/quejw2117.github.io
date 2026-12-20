@@ -6,6 +6,7 @@ import "./section-navigation.css";
 const sections = [
   { id: "top", label: "首页" },
   { id: "commerce", label: "视频作品" },
+  { id: "agents", label: "智能体开发" },
   { id: "work", label: "制作方法" },
   { id: "ability", label: "专业能力" },
   { id: "about", label: "关于我" },

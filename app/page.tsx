@@ -7,6 +7,7 @@ import SpecularLink from "./components/SpecularLink";
 import SectionNavigation from "./components/SectionNavigation";
 import HeroBackground from "./components/HeroBackground";
 import CommerceSlider from "./components/CommerceSlider";
+import AgentWorkbench from "./components/AgentWorkbench";
 import CodexWorkflow from "./components/CodexWorkflow";
 import FeaturedFilms from "./components/FeaturedFilms";
 import { videoLibrary } from "./content/video-library";
@@ -447,6 +448,7 @@ export default function Home() {
         </a>
         <nav aria-label="主导航">
           <a href="#commerce">视频作品</a>
+          <a href="#agents">智能体开发</a>
           <a href="#work">制作方法</a>
           <a href="#ability">专业能力</a>
           <a href="#about">关于我</a>
@@ -519,6 +521,8 @@ export default function Home() {
           <CommerceSlider categories={videoLibrary.categories} />
         </div>
       </section>
+
+      <AgentWorkbench />
 
       <section className="work section-space" id="work" tabIndex={-1}>
         <div className="page-shell">
